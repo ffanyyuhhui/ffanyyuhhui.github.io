@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>范宇汇 · 市场研究 / 数据统计分析 | 求职简历</title>
+<meta name="description" content="范宇汇，安徽大学经济统计学 2026 届，求职方向：市场研究 / 数据统计分析。实习做过函证核验与工厂盘点，项目做过国风电影偏好调研的二元 Logistic 回归分析。">
+<!--
+  ============================================================
+  单页求职网站 · 范宇汇（市场研究 / 数据统计分析方向）
+  ------------------------------------------------------------
+  · 内容来自个人简历，可直接双击用浏览器打开，无需联网、无后端。
+  · 需要替换的位置已在源码中标注「可替换」。
+  · 图片资源统一放在同目录 assets/images/ 下；图片缺失时
+    页面自动保留虚线边框占位，不会导致布局塌陷。
+  ============================================================
+-->
+<style>
+  :root {
+    --bg: #0c0e11;
+    --bg-soft: #101318;
+    --card: #14181f;
+    --card-2: #171c24;
+    --line: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(255, 255, 255, 0.14);
+    --text: #e9ecf1;
+    --muted: #98a1af;
+    --faint: #6a7382;
+    --gold: #cfa768;
+    --gold-soft: rgba(207, 167, 104, 0.11);
+    --gold-line: rgba(207, 167, 104, 0.32);
+    --mono: "SF Mono", "JetBrains Mono", "Roboto Mono", ui-monospace, Consolas, "Courier New", monospace;
+    --maxw: 1120px;
+    --nav-h: 58px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--nav-h) + 20px);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: 0.01em;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      radial-gradient(680px 380px at 78% -6%, rgba(207, 167, 104, 0.075), transparent 70%),
+      radial-gradient(560px 320px at -8% 22%, rgba(90, 130, 190, 0.055), transparent 72%);
+  }
+
+  a { color: inherit; text-decoration: none; }
+  p { margin: 0; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  img { display: block; max-width: 100%; }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* ---------- 顶部细导航 ---------- */
+  .topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: var(--nav-h);
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    background: rgba(12, 14, 17, 0.78);
+    backdrop-filter: saturate(150%) blur(10px);
+    -webkit-backdrop-filter: saturate(150%) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    width: 100%;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .tb-brand { display: flex; align-items: baseline; gap: 10px; }
+  .tb-brand b { font-size: 14.5px; letter-spacing: 0.06em; font-weight: 600; }
+  .tb-brand span {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    color: var(--faint);
+  }
+  .tb-nav {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+  }
+  .tb-nav a {
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    padding: 4px 0;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .tb-nav a:hover { color: var(--gold); border-bottom-color: var(--gold-line); }
+  .tb-mail {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: var(--muted);
+    padding-left: 26px;
+    border-left: 1px solid var(--line);
+    transition: color 0.2s ease;
+  }
+  .tb-mail:hover { color: var(--gold); }
+
+  /* ---------- 首屏 ---------- */
+  .hero {
+    padding-top: calc(var(--nav-h) + 92px);
+    padding-bottom: 84px;
+  }
+
+  .kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 26px;
+  }
+  .kicker::before {
+    content: "";
+    width: 30px;
+    height: 1px;
+    background: var(--gold-line);
+  }
+
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(52px, 9.4vw, 104px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+  .hero .en {
+    margin: 14px 0 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.42em;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+
+  .positioning {
+    margin-top: 30px;
+    max-width: 40ch;
+    font-size: clamp(17px, 2.1vw, 21px);
+    line-height: 1.75;
+    color: #cfd6e0;
+    font-weight: 400;
+  }
+  .positioning em {
+    font-style: normal;
+    color: var(--gold);
+    border-bottom: 1px solid var(--gold-line);
+    padding-bottom: 1px;
+  }
+
+  .hero-meta {
+    margin-top: 44px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 34px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .hero-meta b { color: var(--text); font-weight: 500; }
+  .hero-meta .sep { color: var(--faint); }
+
+  /* ---------- 核心数字 ---------- */
+  .metrics {
+    margin-top: 56px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--line-strong);
+  }
+  .metric {
+    padding: 30px 28px 32px 0;
+    border-right: 1px solid var(--line);
+  }
+  .metric:last-child { border-right: 0; padding-right: 0; }
+  .metric:not(:first-child) { padding-left: 28px; }
+
+  .m-num {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+    line-height: 1.05;
+  }
+  .m-num .n {
+    font-size: clamp(40px, 5.2vw, 56px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .m-num .n.is-text { font-size: clamp(30px, 3.6vw, 38px); letter-spacing: 0; }
+  .m-num .u { font-size: 13px; color: var(--muted); letter-spacing: 0.04em; }
+  .m-label {
+    margin-top: 14px;
+    font-size: 14px;
+    color: #c6cdd8;
+    line-height: 1.65;
+  }
+  .m-src {
+    margin-top: 8px;
+    font-size: 11.5px;
+    font-family: var(--mono);
+    letter-spacing: 0.03em;
+    color: var(--faint);
+  }
+
+  /* ---------- 区块通用 ---------- */
+  section.block {
+    padding: 88px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .sec-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    margin-bottom: 46px;
+  }
+  .sec-no {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: var(--gold);
+    padding-top: 11px;
+    flex: none;
+  }
+  .sec-title h2 {
+    margin: 0;
+    font-size: clamp(24px, 3vw, 31px);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.35;
+  }
+  .sec-title p {
+    margin-top: 9px;
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 62ch;
+  }
+
+  /* ---------- 信息卡片：实习 / 技能与荣誉 ---------- */
+  .case-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    padding: 16px 22px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-bottom: 26px;
+    font-size: 13.5px;
+  }
+  .case-bar .org { font-weight: 600; color: var(--text); }
+  .case-bar .role { color: var(--muted); }
+  .case-bar .time {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+  }
+
+  .case-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .case-card {
+    position: relative;
+    padding: 30px 28px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+  }
+  .case-card:hover { border-color: var(--line-strong); background: var(--card-2); }
+  .case-card.is-result { border-color: var(--gold-line); background: linear-gradient(180deg, var(--gold-soft), transparent 62%); }
+  .case-card.is-result:hover { border-color: var(--gold); }
+
+  .case-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+  .case-step::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+  .case-card h3 {
+    margin: 0 0 14px;
+    font-size: 16.5px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .case-card h3 .hl { color: var(--gold); }
+  .case-card p { font-size: 14px; color: #b9c1cd; line-height: 1.85; }
+  .case-card p + p { margin-top: 12px; }
+  .case-card strong { color: var(--text); font-weight: 600; }
+
+  .case-list { margin-top: 4px; }
+  .case-list li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 14px;
+    color: #b9c1cd;
+    line-height: 1.85;
+    margin-bottom: 9px;
+  }
+  .case-list li:last-child { margin-bottom: 0; }
+  .case-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--gold);
+    opacity: 0.7;
+  }
+
+  .kpi-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--line-strong);
+  }
+  .kpi {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.02em;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-line);
+    border-radius: 6px;
+    padding: 5px 10px;
+    white-space: nowrap;
+  }
+
+  /* ---------- 账实核对表与补充说明 ---------- */
+  .field-lead {
+    max-width: 74ch;
+    font-size: 15.5px;
+    color: #c3cad5;
+    line-height: 1.95;
+    margin-bottom: 40px;
+  }
+  .field-lead strong { color: var(--gold); font-weight: 600; }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+    -webkit-overflow-scrolling: touch;
+  }
+  table.check {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  table.check thead th {
+    text-align: left;
+    padding: 16px 22px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    font-weight: 500;
+    border-bottom: 1px solid var(--line-strong);
+    white-space: nowrap;
+  }
+  table.check tbody td {
+    padding: 16px 22px;
+    border-bottom: 1px solid var(--line);
+    color: #b9c1cd;
+    vertical-align: top;
+    line-height: 1.75;
+  }
+  table.check tbody tr:last-child td { border-bottom: 0; }
+  table.check tbody tr:hover td { background: rgba(255, 255, 255, 0.018); }
+  table.check td.dim {
+    color: var(--text);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  table.check td.res { color: var(--gold); }
+
+  .field-notes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .note {
+    padding: 22px 24px;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--gold-line);
+    border-radius: 8px;
+  }
+  .note .nh {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+    margin-bottom: 9px;
+  }
+  .note p { font-size: 13.5px; color: var(--muted); line-height: 1.8; }
+
+  .bridging {
+    margin-top: 34px;
+    padding: 26px 28px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .bridging .bt {
+    font-size: 12px;
+    font-family: var(--mono);
+    letter-spacing: 0.16em;
+    color: var(--faint);
+    margin-bottom: 12px;
+  }
+  .bridging p { font-size: 14.5px; color: #c3cad5; line-height: 1.95; max-width: 82ch; }
+  .bridging p strong { color: var(--gold); font-weight: 600; }
+
+  /* ---------- 市场调研项目与技能荣誉 ---------- */
+  .proj-head {
+    padding: 30px 32px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin-bottom: 22px;
+  }
+  .proj-head .pt {
+    font-size: clamp(18px, 2.4vw, 22px);
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+  .proj-head .pt span { color: var(--gold); }
+  .proj-head .psub {
+    font-size: 13px;
+    color: var(--faint);
+    font-family: var(--mono);
+    letter-spacing: 0.03em;
+  }
+
+  .proj-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 34px;
+  }
+  .pcol {
+    padding: 24px 26px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--bg-soft);
+  }
+  .pcol h4 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-family: var(--mono);
+    letter-spacing: 0.12em;
+    color: var(--gold);
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  .pcol p, .pcol li { font-size: 13.8px; color: #b9c1cd; line-height: 1.85; }
+  .pcol li { position: relative; padding-left: 15px; margin-bottom: 8px; }
+  .pcol li:last-child { margin-bottom: 0; }
+  .pcol li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 11px;
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--gold);
+    opacity: 0.65;
+  }
+  .pcol .role-hl { color: var(--text); font-weight: 600; }
+
+  .charts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .chart-slot { margin: 0; }
+  .chart-ph {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 288px;
+    padding: 28px;
+    border: 1px dashed rgba(207, 167, 104, 0.38);
+    border-radius: 12px;
+    background:
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.014) 0 10px, transparent 10px 20px),
+      var(--bg-soft);
+    text-align: center;
+  }
+  .chart-ph .tag {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    border: 1px solid var(--gold-line);
+    border-radius: 4px;
+    padding: 3px 9px;
+  }
+  .chart-ph .cname { font-size: 15px; color: var(--text); font-weight: 500; }
+  .chart-ph .chow {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--faint);
+    line-height: 1.9;
+    max-width: 42ch;
+    word-break: break-all;
+  }
+  .chart-ph .chow code {
+    font-family: var(--mono);
+    color: var(--muted);
+    background: rgba(255,255,255,0.04);
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+  .chart-slot figcaption {
+    margin-top: 12px;
+    font-size: 12.5px;
+    color: var(--faint);
+    line-height: 1.7;
+  }
+
+  /* ---------- 底部联系 ---------- */
+  footer.contact {
+    padding: 82px 0 46px;
+    border-top: 1px solid var(--line-strong);
+    background: var(--bg-soft);
+  }
+  .contact-lead {
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+  .contact-sub { font-size: 14px; color: var(--muted); margin-bottom: 42px; }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+  .cbox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 26px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    transition: border-color 0.22s ease, background-color 0.22s ease, transform 0.22s ease;
+  }
+  .cbox:hover { border-color: var(--gold-line); background: var(--card-2); transform: translateY(-1px); }
+  .cbox .cl {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    color: var(--faint);
+    text-transform: uppercase;
+  }
+  .cbox .cv {
+    font-size: 15px;
+    color: var(--text);
+    word-break: break-all;
+    letter-spacing: 0.01em;
+  }
+  .cbox .cv.mono { font-family: var(--mono); font-size: 14px; letter-spacing: 0.02em; }
+  .cbox .ch { font-size: 12px; color: var(--faint); }
+
+  .dl-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 26px;
+    border: 1px solid var(--gold-line);
+    border-radius: 9px;
+    background: var(--gold-soft);
+    color: var(--gold);
+    font-size: 14.5px;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+  }
+  .dl-btn:hover { background: rgba(207, 167, 104, 0.19); border-color: var(--gold); }
+  .dl-btn svg { width: 17px; height: 17px; }
+  .dl-btn .fmt {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--faint);
+    letter-spacing: 0.1em;
+    border-left: 1px solid var(--gold-line);
+    padding-left: 12px;
+  }
+
+  .toolbar {
+    margin-top: 40px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 30px;
+    font-size: 12.5px;
+    color: var(--faint);
+  }
+  .toolbar b { color: var(--muted); font-weight: 500; }
+
+  .copyright {
+    margin-top: 34px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #545c69;
+  }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 34px;
+    transform: translate(-50%, 14px);
+    padding: 10px 18px;
+    background: var(--card-2);
+    border: 1px solid var(--gold-line);
+    border-radius: 8px;
+    color: var(--gold);
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    z-index: 90;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- 首屏两栏 + 白底证件照卡片 ---------- */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 56px;
+    align-items: start;
+  }
+  .hero-left { min-width: 0; }
+
+  .photo-col { flex: none; padding-top: 6px; }
+  .photo-card {
+    padding: 5px;
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid rgba(207, 167, 104, 0.45);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    line-height: 0;
+  }
+  .photo-card img {
+    width: 132px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #eef0f3;
+  }
+  .photo-ph {
+    display: none;
+    width: 132px;
+    aspect-ratio: 3 / 4;
+    border-radius: 10px;
+    background: #f1f2f4;
+    color: #98a1af;
+    font-size: 12px;
+    line-height: 1.7;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .photo-card.img-missing .photo-ph { display: flex; }
+  .photo-cap {
+    margin-top: 12px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    color: var(--faint);
+    text-align: center;
+  }
+
+  /* ---------- 研究项目：硬指标条 ---------- */
+  .hardfacts {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 22px;
+  }
+  .hardfact { background: var(--card); padding: 20px 18px; }
+  .hardfact .hv {
+    font-family: var(--mono);
+    font-size: clamp(19px, 2.3vw, 25px);
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    word-break: break-word;
+  }
+  .hardfact .hk {
+    margin-top: 9px;
+    font-size: 12px;
+    color: #c6cdd8;
+    line-height: 1.6;
+  }
+  .hardfact .hx {
+    margin-top: 6px;
+    font-size: 11px;
+    font-family: var(--mono);
+    color: var(--faint);
+    line-height: 1.65;
+  }
+
+  /* ---------- 实证作品：图片网格 ---------- */
+  .evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .fig-item { margin: 0; min-width: 0; }
+  .fig-frame {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 268px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+  }
+  .fig-frame img {
+    width: 100%;
+    height: auto;
+    max-height: 380px;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+  .fig-ph {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 240px;
+    text-align: center;
+    line-height: 1.8;
+  }
+  .fig-frame.img-missing {
+    border-style: dashed;
+    border-color: rgba(207, 167, 104, 0.38);
+    background:
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.014) 0 10px, transparent 10px 20px),
+      var(--bg-soft);
+  }
+  .fig-frame.img-missing .fig-ph { display: flex; }
+  .fig-ph .tag {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    border: 1px solid var(--gold-line);
+    border-radius: 4px;
+    padding: 3px 9px;
+  }
+  .fig-ph .pname { font-size: 14px; color: var(--text); }
+  .fig-ph .ppath {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--faint);
+    word-break: break-all;
+    max-width: 34ch;
+  }
+  .fig-item figcaption {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+  .fig-item figcaption b { color: var(--gold); font-weight: 600; }
+
+  .field-anon {
+    margin: -24px 0 34px;
+    font-size: 12.5px;
+    font-family: var(--mono);
+    color: var(--faint);
+    letter-spacing: 0.01em;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+    .hero-left { width: 100%; }
+    .photo-col { order: -1; justify-self: start; padding-top: 0; }
+    .photo-card img, .photo-ph { width: 96px; }
+    .hardfacts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .evidence-grid { grid-template-columns: 1fr; }
+    .metrics { grid-template-columns: 1fr; border-top: 1px solid var(--line-strong); }
+    .metric {
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+      padding: 26px 0 28px;
+    }
+    .metric:last-child { border-bottom: 0; }
+    .metric:not(:first-child) { padding-left: 0; }
+    .case-grid { grid-template-columns: 1fr; }
+    .field-notes { grid-template-columns: 1fr; }
+    .proj-grid { grid-template-columns: 1fr; }
+    .charts { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .tb-nav { display: none; }
+    .tb-mail { margin-left: auto; padding-left: 0; border-left: 0; }
+  }
+
+  @media (max-width: 620px) {
+    body { font-size: 15px; }
+    .wrap, .topbar-inner { padding: 0 20px; }
+    .hero { padding-top: calc(var(--nav-h) + 62px); padding-bottom: 60px; }
+    section.block { padding: 62px 0; }
+    .sec-head { gap: 14px; margin-bottom: 32px; }
+    .hero-meta { gap: 8px 18px; font-size: 12.5px; }
+    .case-bar { padding: 14px 16px; gap: 6px 12px; font-size: 12.5px; }
+    .case-bar .time { margin-left: 0; width: 100%; }
+    .case-card, .pcol, .proj-head, .cbox { padding: 22px 20px; }
+    .bridging { padding: 22px 20px; }
+    .tb-brand span { display: none; }
+    .chart-ph { min-height: 232px; padding: 22px 16px; }
+    .fig-frame { min-height: 206px; padding: 10px; }
+    .fig-ph { min-height: 186px; }
+    .hardfacts { grid-template-columns: 1fr; }
+    .photo-cap { font-size: 10px; letter-spacing: 0.12em; }
+    .dl-btn { width: 100%; justify-content: center; }
+    table.check thead th, table.check tbody td { padding: 13px 16px; }
+  }
+
+  @media print {
+    body::before, .topbar, .toast { display: none !important; }
+    body { background: #fff; color: #111; }
+    section.block, footer.contact { border-top: 1px solid #ddd; page-break-inside: avoid; }
+  }
+</style>
+
+<style>
+  /* ---- 首屏目录卡 ---- */
+  .toc {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 40px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .toc a {
+    display: block;
+    padding: 20px 20px 22px;
+    background: var(--card);
+    transition: background-color 0.22s ease;
+  }
+  .toc a:hover { background: var(--card-2); }
+  .toc .tno {
+    display: block;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+  }
+  .toc .ttl {
+    display: block;
+    margin-top: 9px;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .toc .tds {
+    display: block;
+    margin-top: 7px;
+    font-size: 12px;
+    color: var(--faint);
+    line-height: 1.65;
+  }
+  .line { margin: 0; }
+  .closing {
+    margin-top: 22px;
+    padding: 24px 28px;
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-line);
+    border-radius: 12px;
+    font-size: 15px;
+    color: var(--text);
+    line-height: 1.8;
+  }
+  @media (max-width: 960px) {
+    .toc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    .toc { grid-template-columns: 1fr; }
+    .toc a { padding: 16px 18px 18px; }
+    .closing, .line { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ 顶部细导航 ============ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="tb-brand"><b>范宇汇</b><span>FAN YUHUI</span></div>
+    <nav class="tb-nav">
+      <a href="#project">市场调研项目</a>
+      <a href="#skills">技能与荣誉</a>
+      <a href="#intern">实习经历</a>
+      <a href="#contact">联系方式</a>
+    </nav>
+    <a class="tb-mail" href="#contact">ffanyyuhhui@163.com</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ 01 · 首屏 ============ -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="kicker">2026 届 · 经济统计学 · 求职方向：市场研究 / 数据统计分析</p>
+
+          <h1>范宇汇</h1>
+          <p class="en">Fan Yuhui / Market Research</p>
+
+          <p class="positioning">
+            经济统计学本科，做过函证核验、工厂盘点和<em>问卷数据分析</em>
+          </p>
+
+          <div class="hero-meta">
+            <span><b>安徽大学</b> 经济统计学（本科）</span>
+            <span class="sep">/</span>
+            <span>2022.09 — 2026.07</span>
+            <span class="sep">/</span>
+            <span>求职意向：市场研究 / 数据统计分析</span>
+            <span class="sep">/</span>
+            <span>合肥 · 可异地</span>
+          </div>
+
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-num"><span class="n">120<sup style="font-size:.5em;color:var(--gold);">+</sup></span><span class="u">份 / 日</span></div>
+              <p class="m-label">每天处理函证回函：接收、检查、扫描、录入系统</p>
+              <p class="m-src">容诚会计师事务所 · 忙时峰值 260+ 份/日</p>
+            </div>
+            <div class="metric">
+              <div class="m-num"><span class="n">2</span><span class="u">个车间</span></div>
+              <p class="m-label">到工厂车间核对上报数量和实物数量，拍照留证</p>
+              <p class="m-src">安徽某汽车零部件制造企业 · 存货盘点</p>
+            </div>
+            <div class="metric">
+              <div class="m-num"><span class="n is-text">二等奖</span><span class="u">· 省级</span></div>
+              <p class="m-label">第 15 届全国大学生市场调查与分析大赛，校级一等奖</p>
+              <p class="m-src">负责二元 Logistic 回归、图表与 PPT</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="photo-col">
+          <div class="photo-card">
+            <img src="assets/images/avatar-white.jpg" alt="范宇汇证件照"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.parentNode.classList.add('img-missing');">
+            <span class="photo-ph">证件照<br>待放入</span>
+          </div>
+        </aside>
+      </div>
+
+      <!-- 目录卡 -->
+      <nav class="toc" aria-label="页面目录">
+        <a href="#project">
+          <span class="tno">02</span>
+          <span class="ttl">市场调研项目</span>
+          <span class="tds">国风电影偏好研究，二元 Logistic 回归</span>
+        </a>
+        <a href="#skills">
+          <span class="tno">03</span>
+          <span class="ttl">技能与荣誉</span>
+          <span class="tds">分析工具、图表排版、证书与奖项</span>
+        </a>
+        <a href="#intern">
+          <span class="tno">04</span>
+          <span class="ttl">实习经历</span>
+          <span class="tds">容诚会计师事务所、佳安室内设计</span>
+        </a>
+        <a href="#contact">
+          <span class="tno">05</span>
+          <span class="ttl">联系与下载简历</span>
+          <span class="tds">邮箱、电话、PDF 简历下载</span>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============ 02 · 市场调研项目 ============ -->
+  <section class="block" id="project">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">02</span>
+        <div class="sec-title">
+          <h2>市场调研项目</h2>
+          <p>团队发 500 份问卷、收回 437 份有效样本，我用二元 Logistic 回归看哪些因素影响观众偏好，报告拿到校级一等奖、省级二等奖。</p>
+        </div>
+      </div>
+
+      <div class="proj-head">
+        <div class="pt">
+          <span>"银幕流转千年梦，国风入画万象新"</span>——国风电影的偏好分析与市场潜力研究
+        </div>
+        <div class="psub">
+          第 15 届全国大学生市场调查与分析大赛（正大杯）　·　校级一等奖　·　省级二等奖
+        </div>
+      </div>
+
+      <div class="hardfacts">
+        <div class="hardfact">
+          <div class="hv">500<span style="font-size:.55em;"> / 437</span></div>
+          <div class="hk">团队发放问卷 500 份，有效回收 437 份（团队样本）</div>
+          <div class="hx">SAMPLE</div>
+        </div>
+        <div class="hardfact">
+          <div class="hv">OR=6.963</div>
+          <div class="hk">受教育程度：学历越高，越倾向选择国风电影</div>
+          <div class="hx">LOGISTIC · 回归</div>
+        </div>
+        <div class="hardfact">
+          <div class="hv">OR=5.306</div>
+          <div class="hk">导演和演员阵容：阵容对选择的影响排第二</div>
+          <div class="hx">LOGISTIC · 回归</div>
+        </div>
+        <div class="hardfact">
+          <div class="hv">OR=4.646</div>
+          <div class="hk">创新程度（P=0.003）：题材越新，偏好越强</div>
+          <div class="hx">LOGISTIC · 回归</div>
+        </div>
+        <div class="hardfact">
+          <div class="hv">一等奖<span style="font-size:.5em;"> / 二等奖</span></div>
+          <div class="hk">校级一等奖 · 省级二等奖</div>
+          <div class="hx">AWARD</div>
+        </div>
+      </div>
+
+      <div class="proj-grid">
+        <div class="pcol">
+          <h4>研究问题</h4>
+          <ul>
+            <li>观众选不选国风电影，主要看哪几个因素。</li>
+            <li>不同人群的偏好差多少，差在哪里。</li>
+            <li>这些偏好差异对区域市场的票房潜力意味着什么。</li>
+          </ul>
+        </div>
+        <div class="pcol">
+          <h4>我负责的部分</h4>
+          <ul>
+            <li><span class="role-hl">数据整理与描述分析</span>：问卷清洗、编码，做频数、交叉表和分组对比。</li>
+            <li><span class="role-hl">二元 Logistic 回归</span>：确定因变量与解释变量，建模、检验，输出 OR 值并写结果解读。</li>
+            <li><span class="role-hl">图表与 PPT</span>：做报告里的数据图表，做汇报 PPT。</li>
+            <li><span class="role-hl">封面与排版</span>：封面海报、背景设计、配色调整、报告格式统一与内容校正。</li>
+          </ul>
+        </div>
+        <div class="pcol">
+          <h4>结论与工具</h4>
+          <ul>
+            <li>受教育程度、导演和演员阵容、创新程度，是影响观众是否偏好国风电影的主要因素。</li>
+            <li>团队最终获校级一等奖、省级二等奖。</li>
+            <li>工具：SPSS、Excel、Python、R、Stata、可画。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="evidence-grid">
+        <figure class="fig-item">
+          <div class="fig-frame">
+            <img src="assets/images/forest-nomogram.png"
+                 alt="二元 Logistic 回归结果的森林列线图：受教育程度、导演和演员阵容、创新程度等变量的 OR 值与置信区间"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.parentNode.classList.add('img-missing');">
+            <div class="fig-ph">
+              <span class="tag">FIG 01</span>
+              <span class="pname">二元 Logistic 回归 · 森林列线图</span>
+              <span class="ppath">assets/images/forest-nomogram.png</span>
+            </div>
+          </div>
+          <figcaption>
+            <b>解读：</b>把二元 Logistic 回归的 OR 值和置信区间画在一张图上。受教育程度 OR=6.963、导演和演员阵容 OR=5.306、创新程度 OR=4.646（P=0.003），三项偏离 1 最远，是影响观众偏好的主要因素；其余因素的置信区间跨过 1，影响有限。
+          </figcaption>
+        </figure>
+
+        <figure class="fig-item">
+          <div class="fig-frame">
+            <img src="assets/images/competition-cover.jpg"
+                 alt="第 15 届全国大学生市场调查与分析大赛参赛作品《银幕流转千年梦，国风入画万象新》报告封面"
+                 loading="lazy"
+                 onerror="this.style.display='none';this.parentNode.classList.add('img-missing');">
+            <div class="fig-ph">
+              <span class="tag">FIG 02</span>
+              <span class="pname">参赛报告封面</span>
+              <span class="ppath">assets/images/competition-cover.jpg</span>
+            </div>
+          </div>
+          <figcaption>
+            <b>封面：</b>封面海报、背景和整体配色由我完成，报告全篇的格式统一与内容校正也由我负责。作品获校级一等奖、省级二等奖。
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 · 技能与荣誉 ============ -->
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">03</span>
+        <div class="sec-title">
+          <h2>技能与荣誉</h2>
+        </div>
+      </div>
+
+      <div class="proj-grid">
+        <div class="pcol">
+          <h4>数据分析</h4>
+          <ul>
+            <li>Excel：透视表、常用函数、图表。</li>
+            <li>SPSS：描述统计、交叉表、Logistic 回归。</li>
+            <li>Python、R、Stata、EViews：数据清洗与基础建模。</li>
+          </ul>
+        </div>
+        <div class="pcol">
+          <h4>图表与排版</h4>
+          <ul>
+            <li> PowerPoint：汇报 PPT、图表页与版式设计。</li>
+            <li>GraphPad Prism：统计图形绘制。</li>
+            <li>可画：封面海报、背景与配色。</li>
+            <li>Word：长报告排版、目录与格式统一。</li>
+          </ul>
+        </div>
+        <div class="pcol">
+          <h4>证书</h4>
+          <ul>
+            <li>CET-4。</li>
+            <li>C1 驾照。</li>
+            <li>普通话二级甲等。</li>
+            <li>全国美术等级考试十级。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <div class="case-step">奖学金</div>
+          <ul class="case-list">
+            <li>2023 学院奖学金</li>
+            <li>2025 学院奖学金</li>
+          </ul>
+        </article>
+        <article class="case-card">
+          <div class="case-step">竞赛</div>
+          <ul class="case-list">
+            <li>2025 第 15 届全国大学生市场调查与分析大赛（正大杯）：校级一等奖、省级二等奖</li>
+          </ul>
+        </article>
+        <article class="case-card">
+          <div class="case-step">在校表现</div>
+          <ul class="case-list">
+            <li>2023 社会实践积极分子、学生会优秀干事、文体之星</li>
+            <li>2024 推荐入党积极分子</li>
+            <li>排球校赛第四名、第五名</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 · 实习经历 ============ -->
+  <section class="block" id="intern">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no">04</span>
+        <div class="sec-title">
+          <h2>实习经历</h2>
+        </div>
+      </div>
+
+      <div class="case-bar">
+        <span class="org">容诚会计师事务所（特殊普通合伙）· 合肥</span>
+        <span class="role">函证中心实习生 / 审计实习生</span>
+        <span class="time">2026.03 — 2026.04</span>
+      </div>
+
+      <div class="case-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+        <article class="case-card">
+          <div class="case-step">函证中心</div>
+          <h3>每天处理 <span class="hl">120+ 份回函</span>，忙时 260+ 份</h3>
+          <ul class="case-list">
+            <li>接收企业寄回的回函，按项目登记、拆封、分类。</li>
+            <li>逐份检查内容是否填全，签字、盖章是否合规。</li>
+            <li>有问题的回函单独挑出来，按问题类型分类处理，退回或跟进。</li>
+            <li>扫描回函，录入系统，纸质件按项目归档。</li>
+            <li>日均 120+ 份，忙时峰值 260+ 份。</li>
+          </ul>
+          <div class="kpi-row">
+            <span class="kpi">日均 120+ 份</span>
+            <span class="kpi">忙时峰值 260+ 份</span>
+            <span class="kpi">异常回函单独处理</span>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-step">审计外勤</div>
+          <h3>去客户工厂 <span class="hl">2 个车间</span>盘点存货</h3>
+          <ul class="case-list">
+            <li>出差到安徽某汽车零部件制造企业的 2 个车间，核对存货。</li>
+            <li>拿车间上报的数量，和现场清点到的实物数量一项一项对。</li>
+            <li>对不上的拍照留证，把差异写在盘点底稿上。</li>
+            <li>差异项整理成表，交给带队的审计老师复核。</li>
+          </ul>
+          <p style="margin-top:14px;font-size:12px;color:var(--faint);">客户名称按审计保密要求作匿名处理。</p>
+        </article>
+
+      </div>
+
+
+      <div class="case-bar" style="margin-top:34px;">
+        <span class="org">安徽佳安室内设计有限公司 · 合肥</span>
+        <span class="role">生产实习生</span>
+        <span class="time">2024.07 — 2024.09</span>
+      </div>
+
+      <div class="case-grid" style="grid-template-columns:1fr;">
+        <article class="case-card">
+          <div class="case-step">客户信息与报价</div>
+          <h3>录客户信息、做<span class="hl">报价单</span>、跟进度</h3>
+          <ul class="case-list">
+            <li>收集并录入潜在客户信息，日均 60+ 条，覆盖工装、地产等 5 类行业。</li>
+            <li>对接客户需求，完成 CAD 效果图报价 60+ 份，促成意向订单 7 笔。</li>
+            <li>优化沟通话术，后续跟进效率提升约 30%。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="closing">这些经历让我习惯先核对原始数据，再做分析。</div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 05 · 联系与下载简历 ============ -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <p class="contact-lead">简历和作品都在这一页，需要更多材料可以直接找我。</p>
+    <p class="contact-sub">求职方向：市场研究 / 数据统计分析，可接受全职实习与毕业求职。</p>
+
+    <div class="contact-grid">
+      <a class="cbox" id="mailCard" href="mailto:ffanyyuhhui@163.com">
+        <span class="cl">Email</span>
+        <span class="cv mono">ffanyyuhhui@163.com</span>
+        <span class="ch">点击复制到剪贴板</span>
+      </a>
+
+      <a class="cbox" href="tel:+8613251691567">
+        <span class="cl">Phone</span>
+        <span class="cv mono">132 5169 1567</span>
+        <span class="ch">工作日 9:00 — 21:00</span>
+      </a>
+
+      <a class="cbox" href="mailto:ffanyyuhhui@163.com?subject=%E5%85%B3%E4%BA%8E%E6%82%A8%E7%9A%84%E7%AE%80%E5%8E%86%EF%BC%88%E9%87%87%E7%94%A8%E9%82%80%E7%BA%A6%EF%BC%89">
+        <span class="cl">Location</span>
+        <span class="cv">安徽 · 合肥</span>
+        <span class="ch">安徽大学 · 经济统计学</span>
+      </a>
+    </div>
+
+    <a class="dl-btn" href="范宇汇-简历.pdf" download="范宇汇-简历.pdf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12"/>
+        <path d="M7 11l5 5 5-5"/>
+        <path d="M4 20h16"/>
+      </svg>
+      下载完整简历（PDF）
+      <span class="fmt">A4 · 约 306 KB</span>
+    </a>
+
+    <div class="toolbar">
+      <span><b>分析工具</b> Excel · SPSS · Python · R · Stata · EViews · GraphPad Prism</span>
+      <span><b>证书</b> CET-4 · C1 驾照 · 普通话二级甲等 · 全国美术等级考试十级</span>
+      <span><b>荣誉</b> 2023+2025 学院奖学金 · 2025 市场调查大赛校级一等奖 / 省级二等奖</span>
+    </div>
+
+    <div class="copyright">
+      <span>FAN YUHUI · ECONOMIC STATISTICS · 2026</span>
+      <span>本页内容与所附 PDF 简历一致</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">邮箱已复制</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 点击邮箱卡片复制地址，失败时回退为选中文本 */
+  var mailCard = document.getElementById('mailCard');
+  var toast = document.getElementById('toast');
+  var email = 'ffanyyuhhui@163.com';
+  var timer = null;
+
+  function showToast(text) {
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('show'); }, 1800);
+  }
+
+  function fallbackCopy() {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = email;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(ok ? '邮箱已复制' : '请手动复制：' + email);
+    } catch (e) {
+      showToast('请手动复制：' + email);
+    }
+  }
+
+  if (mailCard) {
+    mailCard.addEventListener('click', function (e) {
+      // 复制成功时阻止默认的 mailto 跳转，复制失败则正常打开邮件客户端
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(function () {
+          e.preventDefault();
+          showToast('邮箱已复制');
+        }, function () {
+          e.preventDefault();
+          fallbackCopy();
+        });
+      } else {
+        e.preventDefault();
+        fallbackCopy();
+      }
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
